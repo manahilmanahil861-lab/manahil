@@ -1,2 +1,3 @@
-HELLO MY NAME IS MANAHIL. IAM CURRENTLY STUDYING IN NUST NBC DOING BS IN COMPUTER SCIENCE.
-THANK YOU I REALLY HOPE I HAVE A GREAT DAY.
+# About Me
+
+I am excited to learn new skills and build practical projects. This course is helping me develop my knowledge and confidence through hands-on practice.
