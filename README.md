@@ -1,1 +1,1 @@
-lab 9 2026 solved
+FILES OF LABS CS 26
